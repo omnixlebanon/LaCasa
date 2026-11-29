@@ -296,7 +296,7 @@ nav ul li a:focus {
         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
     }
 
-    .nav-inner {
+    nav .nav-inner {
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
         grid-template-rows: auto auto;
