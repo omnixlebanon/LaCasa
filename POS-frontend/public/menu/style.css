@@ -326,6 +326,7 @@ nav ul li a:focus {
         display: flex;
         gap: 10px;
         flex-wrap: wrap;
+        justify-content: center;
         list-style: none;
         padding: 0;
         margin: 0;
