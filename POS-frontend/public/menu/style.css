@@ -297,12 +297,32 @@ nav ul li a:focus {
     }
 
     .nav-inner {
-        display: flex;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-rows: auto auto;
+        column-gap: 12px;
+        row-gap: 4px;
         align-items: center;
-        justify-content: space-between;
+    }
+
+    nav .logo {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    nav .logo img {
+        height: 48px;
+    }
+
+    nav .theme-toggle-btn {
+        grid-column: 2;
+        grid-row: 1;
+        white-space: nowrap;
     }
 
     nav ul {
+        grid-column: 1 / -1;
+        grid-row: 2;
         display: flex;
         gap: 10px;
         flex-wrap: wrap;
